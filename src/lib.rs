@@ -1,0 +1,1 @@
+//! [Vec works](std::vec::Vec) [Vec::push does not](std::vec::Vec::push) [usize works](usize) [usize::MAX does not](usize::MAX) [std::io::ErrorKind works](std::io::ErrorKind) [std::io::ErrorKind::NotFound does not](std::io::ErrorKind::NotFound)
